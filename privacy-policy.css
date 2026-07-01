@@ -1,0 +1,108 @@
+/* Define the primary color palette (matching contact_form.html) */
+:root {
+  --color-bg-dark: #000000;
+  --color-card-bg: #0d0d0d;
+  --color-cyan: #0129ba;
+  --color-text-light: #f0f9ff;
+  --color-text-faint: #94a3b8;
+  --shadow-glow: 0 0 15px var(--color-cyan);
+  --shadow-text: 0 0 5px rgba(8, 0, 255, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+body {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-light);
+  margin: 0;
+  padding: 0;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+/* --- Policy Container --- */
+.policy-container {
+  z-index: 1;
+  background-color: var(--color-card-bg);
+  border-radius: 20px;
+  padding: 50px;
+  max-width: 900px;
+  width: 100%;
+  /* Primary glow effect */
+  box-shadow: var(--shadow-glow);
+  border: 1px solid rgba(0, 47, 255, 0.4);
+  line-height: 1.8;
+}
+
+/* Headings */
+.h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: var(--color-cyan);
+  letter-spacing: 1px;
+  text-shadow: var(--shadow-text);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.h2 {
+  font-size: 1.8rem;
+  color: var(--color-text-light);
+  margin-top: 40px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid rgba(0, 17, 255, 0.2);
+  padding-bottom: 5px;
+}
+
+.h3 {
+  font-size: 1.3rem;
+  color: var(--color-text-light);
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.p,
+.li {
+  font-size: 1rem;
+  color: var(--color-text-faint);
+  margin-bottom: 15px;
+}
+
+.ul {
+  list-style-type: disc;
+  margin-left: 25px;
+  padding-bottom: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .policy-container {
+    padding: 30px;
+  }
+  .h1 {
+    font-size: 2rem;
+  }
+  .h2 {
+    font-size: 1.5rem;
+  }
+  .h3 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .policy-container {
+    padding: 20px;
+  }
+  .h1 {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="contact02.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <img src="assets/images/logo02.png" alt="InsightGrid AI Logo" />
+        </a>
+
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">
+              <i class="fas fa-home"></i>
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="index.html#faq" class="nav-link">
+              <i class="fas fa-info-circle"></i>
+              FAQs
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="index.html#features" class="nav-link">
+              <i class="fas fa-cogs"></i>
+              Features
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="index.html#showcase" class="nav-link">
+              <i class="fas fa-briefcase"></i>
+              Results
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="contact02.html" class="nav-link active">
+              <i class="fas fa-envelope"></i>
+              Contact
+            </a>
+          </li>
+          <li class="nav-item nav-cta">
+            <a href="contact02.html" class="nav-link">
+              <button class="btn-get-started">Get Started</button>
+            </a>
+          </li>
+        </ul>
+
+        <button class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Navigation Button -->
+    <a href="#" class="quantum-scroll-btn" id="cyberTopNav">
+      <i class="fas fa-chevron-up"></i>
+      <span>Back to Top</span>
+    </a>
+
+    <!-- 📄 Main Content -->
+    <main>
+      <!-- Custom Modal -->
+      <div id="message-modal" class="modal">
+        <div class="modal-content">
+          <p id="modal-text"></p>
+          <button onclick="closeModal()">Close</button>
+        </div>
+      </div>
+
+      <div class="main-container">
+        <!-- Left Panel -->
+        <div class="info-panel c-animate c-slide-right">
+          <h2 class="h2">Contact Us</h2>
+
+          <p class="p sub-text">
+            Let's connect and explore how AI-powered analytics can transform
+            your business data.
+          </p>
+
+          <div class="contact-detail">
+            <i class="fas fa-envelope"></i>
+            <div class="detail-text">
+              <strong>Email</strong>
+              <span>info@insightgrid.ai</span>
+            </div>
+          </div>
+
+          <!-- Additional Info Section -->
+          <div class="additional-info">
+            <h3>Why Choose InsightGrid AI?</h3>
+
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> AI-Powered Data Analytics</li>
+
+              <li><i class="fas fa-check"></i> Real-Time Business Insights</li>
+
+              <li>
+                <i class="fas fa-check"></i> Interactive Analytics Dashboards
+              </li>
+
+              <li><i class="fas fa-check"></i> Secure Data Processing</li>
+
+              <li><i class="fas fa-check"></i> Dedicated Support Team</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="form-panel c-animate c-slide-left">
+          <h2 class="h2">Send a Message</h2>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name" class="required">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your full name"
+                required
+                minlength="2"
+                maxlength="50"
+                pattern="[A-Za-z\s]+"
+                title="Please enter letters only (at least 2 characters)"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="required">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+                maxlength="100"
+                title="Please enter a valid email address"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+1 (555) 123-4567"
+                maxlength="20"
+                pattern="[0-9+\-\(\)\s]+"
+                title="Please enter a valid phone number (numbers, +, -, (, ) only)"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="details" class="required">Message</label>
+              <textarea
+                id="details"
+                name="details"
+                placeholder="Tell us about your analytics or data requirements..."
+                required
+                minlength="10"
+                maxlength="1000"
+                title="Please enter at least 10 characters"
+              ></textarea>
+            </div>
+
+            <button type="submit">
+              <i class="fas fa-paper-plane"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </main>
+    <!-- 👣 Footer -->
+    <footer class="combined-footer">
+      <div class="footer-container">
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+          <div class="footer-brand">
+            <h3>InsightGrid AI</h3>
+            <p>
+              AI-powered business intelligence platform that transforms raw data
+              into powerful insights, interactive dashboards, and smarter
+              business decisions.
+            </p>
+            <a href="contact02.html" class="footer-cta">Get Started Now</a>
+          </div>
+
+          <!-- Quick Links Column -->
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li>
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+              </li>
+              <li>
+                <a href="index.html#faq">
+                  <i class="fas fa-info-circle"></i> FAQs
+                </a>
+              </li>
+              <li>
+                <a href="index.html#features">
+                  <i class="fas fa-star"></i> Features
+                </a>
+              </li>
+              <li>
+                <a href="index.html#showcase">
+                  <i class="fas fa-chart-line"></i> Analytics
+                </a>
+              </li>
+              <li>
+                <a href="index.html#testemonials">
+                  <i class="fas fa-comment"></i> Testimonials
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Column -->
+          <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p><i class="fas fa-envelope"></i> info@insightgrid.ai</p>
+          </div>
+
+          <!-- Support Column -->
+          <div class="footer-support">
+            <h4>Quick Access</h4>
+
+            <p>
+              <i class="fas fa-rocket"></i>
+              <a href="contact02.html">Get Started</a>
+            </p>
+
+            <p>
+              <i class="fas fa-chart-line"></i>
+              <a href="index.html#performance">View Analytics</a>
+            </p>
+
+            <p>
+              <i class="fas fa-comment"></i>
+              <a href="index.html#testimonials">Testimonials</a>
+            </p>
+
+            <p>
+              <i class="fas fa-phone"></i>
+              <a href="contact02.html">Contact Us</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <div class="footer-disclaimer">
+            <p>
+              <strong>Notice:</strong> InsightGrid AI provides analytics and
+              data visualization tools designed to support business insights and
+              decision-making. Results may vary depending on the quality of
+              input data.
+            </p>
+          </div>
+
+          <div class="footer-legal">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="termandcondition.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <script src="contact.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
